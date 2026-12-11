@@ -1,0 +1,20 @@
+{
+  "name": "piper_sdk",
+  "package": "piper_sdk",
+  "version": "1.0.0",
+  "title": "مكتبة piper_sdk للغة APL",
+  "description": "مكتبة piper_sdk للغة APL. كلمات عربية للغة APL تلف حزمة piper_sdk.",
+  "entry": "piper_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "piper_sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "piper_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-piper_sdk"
+}
