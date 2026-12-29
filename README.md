@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة piper_sdk للغة APL
 
 مكتبة piper_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `piper_sdk`.
